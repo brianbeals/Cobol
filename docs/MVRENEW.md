@@ -145,7 +145,7 @@ The comment in the source reads: *"Crude day count. Good enough per J.R. Nobody 
 | 3 | County surcharge table frozen at 1991 rates | `WS-CNTY-TAB` | Counties added or changed since 1991 silently receive $0 surcharge |
 | 4 | No input validation | All sections | Zero weight, future expiration dates, invalid county codes all process silently |
 | 5 | `GO TO` in penalty section | `5000-PENALTY` | Structured but fragile — adding a new tier requires careful placement to avoid falling through |
-| 6 | `WS-PLATE` is never used | `WS-INPUT` | Carried for the caller; confirms this module is pure calculation, not a complete transaction |
+| 6 | `WS-PLATE` is never used | `WS-INPUT` | Carried for the caller — confirms this module is pure calculation, not a complete transaction |
 
 ---
 
@@ -172,4 +172,4 @@ If this program is ever rewritten or replaced, the following must be verified be
 
 ---
 
-*Documented by BOB · July 2026*
+*brian.beals@lrs.com — Made with BOB*

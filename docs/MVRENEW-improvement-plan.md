@@ -240,4 +240,4 @@ If the goal is to eventually replace MVRENEW entirely, the recommended path is:
 
 ---
 
-*Written by BOB · July 2026*
+*brian.beals@lrs.com — Made with BOB*
